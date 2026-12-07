@@ -146,7 +146,7 @@ export default function Seminary() {
           <h2 className="display mt-4 text-3xl md:text-5xl">2026 Fall Ecumenical Celebration</h2>
           <p className="mt-5 text-lg">Celebrating Our 2026 Fall Class of Honorees &amp; Graduates</p>
           <p className="mt-2 text-muted">December 5, 2026 · Augusta, Georgia</p>
-          <iframe title="2026 Fall Ecumenical Celebration video" src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fv%2F1C1j2dHXKS%2F%3Fmibextid%3DwwXIfr&amp;show_text=false" className="mt-8 aspect-video w-full rounded-xl border-0" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen loading="lazy" />
+          <iframe title="2026 Fall Ecumenical Celebration video" src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fsctonda.kelly%2Fvideos%2F1217391241024725%2F&amp;show_text=0&amp;width=560" className="mt-8 aspect-video w-full rounded-xl border-0" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen loading="lazy" />
           <a href="https://www.facebook.com/share/v/1C1j2dHXKS/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" className="btn btn-crimson mt-6">Watch Celebration on Facebook</a>
         </div>
       </section>
