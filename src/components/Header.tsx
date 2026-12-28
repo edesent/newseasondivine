@@ -71,7 +71,7 @@ export default function Header({ showElevation }: { showElevation: boolean }) {
                 href="/elevation"
                 className="ml-2 whitespace-nowrap rounded-full border border-gold/70 px-4 py-2 text-[0.9rem] font-semibold text-gold-hi transition-colors hover:bg-gold/10"
               >
-                Dec 5 · Elevation
+                Feb 27 · Elevation
               </Link>
             ) : null}
             <Link href="/give" className="btn btn-gold ml-2 !px-5 !py-2.5">
@@ -101,7 +101,7 @@ export default function Header({ showElevation }: { showElevation: boolean }) {
           {showElevation ? (
             <Link href="/elevation" className="mb-3 rounded-2xl border border-gold/50 px-5 py-4 text-gold-hi">
               <span className="eyebrow block text-[0.68rem]">{elevation.dateText}</span>
-              <span className="display mt-1 block text-2xl">Elevation & Graduation</span>
+              <span className="display mt-1 block text-2xl">Ecumenical Elevation</span>
             </Link>
           ) : null}
           <Link href="/" className="display border-b border-ivory/12 py-4 text-[1.9rem]">
