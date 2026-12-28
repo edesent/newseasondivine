@@ -4,6 +4,7 @@ import { Fill } from "@/components/Blank";
 import OnAir from "@/components/OnAir";
 import Quarters from "@/components/Quarters";
 import RadioDial from "@/components/RadioDial";
+import Season2027 from "@/components/Season2027";
 import { photos } from "@/lib/photos";
 import { daysUntil, elevation, elevationAhead, honorary, honoraryOpen, org, pastors, sabbath, show } from "@/lib/site";
 
@@ -41,8 +42,8 @@ export default function Home() {
             {org.city}, {org.state}
           </p>
           <h1 className="display mt-3 max-w-5xl text-[clamp(2.6rem,6.6vw,6rem)] font-extrabold">
-            <span className="shadow-photo">Every season</span>{" "}
-            <span className="gold-text drop-shadow-[0_3px_14px_rgb(0_0_0/0.7)]">has a purpose.</span>
+            <span className="shadow-photo">2027 is your year</span>{" "}
+            <span className="gold-text drop-shadow-[0_3px_14px_rgb(0_0_0/0.7)]">to SOAR!</span>
           </h1>
         </div>
       </section>
@@ -80,6 +81,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <Season2027 />
 
       {/* ---------------------------------------------------------- Who we are */}
       <section className="bg-paper py-20 md:py-28">
@@ -177,13 +180,13 @@ export default function Home() {
                 className="mt-9 flex items-start gap-4 rounded-2xl border border-gold/60 bg-paper p-5 transition-colors hover:border-crimson"
               >
                 <span className="display shrink-0 rounded-lg bg-crimson px-3 py-2 text-center text-paper">
-                  <span className="block text-[0.7rem] tracking-[0.2em]">OCT</span>
-                  <span className="block text-2xl leading-none">31</span>
+                  <span className="block text-[0.7rem] tracking-[0.2em]">FEB</span>
+                  <span className="block text-2xl leading-none">1</span>
                 </span>
                 <span>
                   <span className="block font-semibold">Honorary doctorate submissions close {honorary.deadlineText}.</span>
                   <span className="mt-1 block text-[0.96rem] text-muted">
-                    The 2026 honorees will be recognized at the Ecumenical Elevation Celebration on December 5. See what to send →
+                    The 2027 honorees will be recognized at the Ecumenical Elevation Celebration in Durham, NC, on February 27. See what to send →
                   </span>
                 </span>
               </Link>
@@ -192,20 +195,11 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ---------------------------------------------------------- Invitation graphic */}
       {showElevation ? (
-        <section className="bg-night py-12 md:py-20" aria-label="Ecumenical Elevation Celebration invitation">
-          <div className="wrap mx-auto max-w-5xl">
-            <Link href="/elevation" aria-label="Learn more about the Ecumenical Elevation Celebration">
-              <Image
-                src="/events/gradua.png"
-                alt="Invitation graphic for the Ecumenical Elevation Celebration"
-                width={1200}
-                height={1600}
-                sizes="(min-width: 1024px) 960px, 100vw"
-                className="mx-auto h-auto w-full rounded-xl object-contain"
-              />
-            </Link>
+        <section className="bg-[#282353] py-12 text-ivory">
+          <div className="wrap flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+            <div><p className="eyebrow text-gold-hi">{elevation.dateText} · {days} days to go</p><h2 className="display mt-3 text-3xl">{elevation.name}</h2><p className="mt-3 text-mist">{elevation.time} · {elevation.place}</p></div>
+            <Link href="/elevation" className="btn btn-gold self-start md:self-auto">Celebration details</Link>
           </div>
         </section>
       ) : null}
@@ -218,7 +212,7 @@ export default function Home() {
             <h2 className="display mt-6 text-[clamp(2.1rem,4.8vw,3.7rem)]">Weekdays at nine, on 1380 AM and 93.3 FM.</h2>
             <p className="mt-5 max-w-xl text-[1.12rem] leading-relaxed text-mist">
               <strong className="text-ivory">{show.name}</strong> is on {show.radio} every weekday from 9 to 11 in the morning, and at noon on {show.tv}.
-              Spiritual conversation, motivation, life talks, prayer and celebrity interviews, hosted by Apostle Sctonda, the station’s program director.
+              Prayer and motivation, celebrity interviews, trending news and the best in gospel music of yesterday and today, hosted by Apostle Sctonda, the station’s General Manager and Program Director.
             </p>
             <RadioDial className="mt-8 w-full max-w-xl" />
             <div className="mt-8 flex flex-wrap gap-3">

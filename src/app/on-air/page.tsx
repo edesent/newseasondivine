@@ -34,7 +34,7 @@ export default function OnAirPage() {
             <p className="eyebrow text-[0.72rem] text-crimson">The show</p>
             <h2 className="display mt-4 text-[clamp(2rem,4.6vw,3.5rem)]">{show.name}</h2>
             <p className="mt-5 max-w-2xl text-[1.12rem] leading-relaxed text-ink/85">
-              Spiritual conversation, motivation, life talks, prayer and celebrity interviews, on the station where Apostle Sctonda is program director.
+              Prayer and motivation, celebrity interviews, trending news, and the best in gospel music of yesterday and today. Apostle Sctonda serves as WNRR General Manager and Program Director.
             </p>
             <div className="mt-10 grid gap-4 sm:grid-cols-2">
               <div className="card p-6">
@@ -48,7 +48,7 @@ export default function OnAirPage() {
               <div className="card p-6">
                 <p className="eyebrow text-[0.66rem] text-crimson">Television</p>
                 <p className="display mt-2 text-2xl">Weekdays at 12 noon</p>
-                <p className="mt-2 text-[1.02rem] text-ink/80">{show.tv}, Watchmen Broadcasting</p>
+                <p className="mt-2 text-[1.02rem] text-ink/80">Noon Day Prayer · {show.tv}, Watchmen Broadcasting</p>
               </div>
             </div>
             <div className="mt-8 rounded-2xl bg-night p-5 md:p-7">
@@ -84,7 +84,7 @@ export default function OnAirPage() {
         <div className="wrap grid items-center gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:gap-16">
           <div className="overflow-hidden rounded-xl border border-ink/10 bg-paper shadow-sm">
             <div className="p-5 text-center">
-              <p className="eyebrow text-[0.72rem] text-crimson">Premiere show • Episode 1</p>
+              <p className="eyebrow text-[0.72rem] text-crimson">From the premiere · Episode 1</p>
               <p className="mt-3 text-sm text-ink/70">Official show flyer: The Gordons at Home — After I Do</p>
             </div>
             <Image src="/photos/867413229-29114573098161264-9067167987294848165-n.jpg" alt="The Gordons at Home premiere flyer — After I Do, Sunday nights at 9 PM Eastern on Facebook Live" width={526} height={526} sizes="(min-width: 1024px) 480px, 90vw" className="block h-auto w-full" />
@@ -95,7 +95,7 @@ export default function OnAirPage() {
             <p className="mt-5 text-lg leading-relaxed text-ink/85">Join Senior Pastor Dr. Heldin C. Gordon and Apostle Dr. Sctonda Kelly Gordon for real discussions, intentional prayer, and inspiration about family, marriage, ministry, and music.</p>
             <h3 className="display mt-7 text-2xl">Episode 1: “After I Do”</h3>
             <p className="mt-3 text-ink/80">Things you quickly learn after the wedding — plus practical steps to keep husband and wife on one accord. Honest conversations, biblical wisdom, and real-life experiences.</p>
-            <p className="mt-6 font-semibold text-crimson">Live every Sunday night at 9:00 PM Eastern on Facebook.</p>
+            <p className="mt-6 font-semibold text-crimson">Live every Sunday night at 9:00 PM Eastern on Facebook. Topics include love, leadership, communication, family unity and marriage through life’s challenges.</p>
             <div className="mt-8 overflow-hidden rounded-xl bg-black">
               <iframe title="The Gordons at Home — Facebook video" src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fv%2F19cp6vYUE6%2F&show_text=false&width=720" width="720" height="405" className="block aspect-video w-full" style={{ border: 0 }} allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen loading="lazy" />
             </div>

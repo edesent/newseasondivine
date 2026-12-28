@@ -44,15 +44,29 @@ export default function Seminary() {
           </a>
           {open ? (
             <a href="#honorary" className="btn btn-ghost">
-              Honorary doctorate · closes Oct 31
+              Honorary doctorate · closes Feb 1
             </a>
           ) : null}
         </div>
       </PageHead>
 
-      <section aria-label="Seminary and Chaplaincy Fall Enrollment Flyer" className="bg-paper py-8 md:py-12">
+      <section aria-label="Winter enrollment 2027" className="bg-paper py-8 md:py-12">
         <div className="wrap mx-auto max-w-4xl">
-          <Image src="/images/img-2378.jpeg" alt="New Season Divine Ministries Theological Seminary and Chaplaincy Institute fall enrollment schedule, online certificate and degree programs" width={1024} height={1536} priority sizes="(min-width: 1024px) 896px, 100vw" className="mx-auto block h-auto w-full rounded-lg" />
+          <div className="rounded-2xl bg-[#142045] p-6 md:p-10 text-ivory">
+            <p className="eyebrow text-gold-hi">Winter enrollment · January 25, 2027</p>
+            <h2 className="display mt-3 text-3xl md:text-4xl">Clergy &amp; ministers — position yourself for marketplace ministry in 2027!</h2>
+            <p className="mt-4 text-lg">Your Calling. Your Credentials. Your Career. Earn your degree or certificate through accelerated, affordable theological education.</p>
+            <div className="mt-6 grid gap-5 md:grid-cols-2">
+              <div className="rounded-xl border border-gold/40 p-5"><h3 className="font-bold text-gold-hi">Online certificate pathways</h3><p className="mt-2">Chaplaincy · Life &amp; Career Coach · Published Author · Innovative Christian Leadership</p><p className="mt-3 font-semibold">Chaplaincy: Mondays, 7–9 PM Eastern</p></div>
+              <div className="rounded-xl border border-gold/40 p-5"><h3 className="font-bold text-gold-hi">Degree pathways</h3><p className="mt-2">Bachelor’s in Christian Leadership or Biblical Studies; Master’s and Doctorate in Theology; dual Master of Divinity / Doctor of Divinity in Christian Transformational Psychotherapy.</p><p className="mt-3 font-semibold">Degree classes: Tuesdays &amp; Wednesdays, 7–9 PM Eastern</p></div>
+            </div>
+            <p className="mt-6 text-sm text-ivory/90">Program leadership: Apostle Dr. Sctonda Kelly Gordon, President &amp; Chancellor; Dr. Heldin C. Gordon, Director of Pastoral Care; Dr. Fredricka E. Middleton, Chaplaincy Program Director.</p>
+            <a href="#enroll" className="btn btn-gold mt-6">Request enrollment information</a>
+          </div>
+          <figure className="mt-8 mx-auto max-w-3xl rounded-xl border border-gold/30 overflow-hidden bg-white">
+            <Image src="/events/soar-enrollment-2027.jpeg" alt="2027 is your year to SOAR — winter classes, degree and certificate programs" width={1199} height={1312} sizes="(min-width: 1024px) 768px, 100vw" className="block w-full h-auto" />
+            <figcaption className="p-4 text-center"><a href="/events/soar-enrollment-2027.jpeg" target="_blank" rel="noopener noreferrer" className="font-semibold text-crimson hover:underline">View full-size enrollment flyer</a></figcaption>
+          </figure>
         </div>
       </section>
 
@@ -88,21 +102,12 @@ export default function Seminary() {
               Questions? Call the Chancellor’s office at <Obf b64={org.phoneB64} className="font-semibold text-crimson hover:underline" />.
             </p>
           </div>
-          <div data-reveal className="grid content-start gap-6">
-            <div className="framed rotate-[-1deg] rounded-[4px]">
-              <Image
-                src={photos.chaplaincyEnrollment.src}
-                alt={photos.chaplaincyEnrollment.alt}
-                width={photos.chaplaincyEnrollment.w}
-                height={photos.chaplaincyEnrollment.h}
-                sizes="(min-width: 1024px) 440px, 90vw"
-                className="block h-auto w-full rounded-[2px]"
-              />
+          <figure id="chaplaincy-2027" data-reveal className="scroll-mt-24 grid content-start gap-4">
+            <div className="framed rounded-[4px]">
+              <Image src="/events/chaplaincy-2027.webp" alt="2027 NSDM Chaplaincy Program — certification pathways, training highlights and marketplace ministry" width={1219} height={1290} sizes="(min-width: 1024px) 440px, 90vw" className="block w-full h-auto rounded-[2px]" />
             </div>
-            <p className="text-[0.92rem] text-muted">
-              The six-month Certified Chaplain Program meets Monday nights from 7 to 9 PM, with the fall class beginning September 14, 2026.
-            </p>
-          </div>
+            <figcaption className="text-[0.92rem] text-muted">Winter classes begin January 25, 2027. Online chaplaincy classes meet Mondays, 7–9 PM Eastern. <a href="/events/chaplaincy-2027.webp" target="_blank" rel="noopener noreferrer" className="font-semibold text-crimson hover:underline">View full-size chaplaincy flyer.</a></figcaption>
+          </figure>
         </div>
       </section>
 
@@ -130,7 +135,7 @@ export default function Seminary() {
           </div>
           {celebration ? (
             <p data-reveal className="mt-10 text-[1.05rem] text-mist">
-              The next graduates walk on {elevation.dateText.replace("Saturday, ", "")} at the{" "}
+              Join us in Durham on {elevation.dateText.replace("Saturday, ", "")} at the{" "}
               <Link href="/elevation" className="font-semibold text-gold-hi underline-offset-4 hover:underline">
                 {elevation.name}
               </Link>
@@ -164,7 +169,7 @@ export default function Seminary() {
               </p>
             </div>
             <div className={`rounded-2xl p-6 ${open ? "bg-crimson text-paper" : "border border-ink/15 bg-paper"}`}>
-              <p className="eyebrow text-[0.68rem] opacity-80">{open ? "Submissions are open" : "Submissions for 2026 have closed"}</p>
+              <p className="eyebrow text-[0.68rem] opacity-80">{open ? "Submissions are open" : "Submissions for this celebration have closed"}</p>
               <p className="display mt-2 text-2xl">{open ? `Send your package by ${honorary.deadlineText}` : "Ask about the next class of honorees"}</p>
               <a href="#enroll" className={`btn mt-5 ${open ? "btn-gold" : "btn-crimson"}`}>
                 Request an application
@@ -232,7 +237,7 @@ export default function Seminary() {
               <p className="eyebrow text-[0.68rem] text-crimson">For pastors</p>
               <h3 className="display mt-2 text-[1.5rem]">The Nehemiah Project</h3>
               <p className="mt-2 text-[1.02rem] text-ink/80">
-                Pastors, ask us about the Nehemiah Project. Pick it on the form, or call <Obf b64={org.phoneB64} className="font-semibold text-crimson hover:underline" />.
+                Rebuilding lives, restoring hope, empowering Kingdom leaders (Nehemiah 2:18). Pastors, ask us about the Nehemiah Project. Pick it on the form, or call <Obf b64={org.phoneB64} className="font-semibold text-crimson hover:underline" />.
               </p>
             </div>
             <div className="mt-6 rounded-2xl border border-ink/12 bg-white p-6">

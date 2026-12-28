@@ -10,8 +10,8 @@ import { daysUntil, elevation, elevationAhead, honorary, honoraryOpen, org } fro
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
-  title: "Ecumenical Elevation & Graduation Celebration",
-  description: `${elevation.dateText} in ${org.city}, Georgia: graduation for the ${org.seminaryShort}, honorary doctorates and elevations.`,
+  title: "Ecumenical Elevation Celebration",
+  description: `${elevation.dateText} in ${elevation.city}: honorary doctorates and elevations for the ${org.seminaryShort}.`,
   alternates: { canonical: "/elevation" },
 };
 
@@ -22,7 +22,7 @@ export default function Elevation() {
 
   if (!ahead) {
     return (
-      <PageHead eyebrow={elevation.name} title="The 2026 celebration has taken place." lead="Thank you to everyone who came to honor this year’s graduates and honorees.">
+      <PageHead eyebrow={elevation.name} title="The 2027 celebration has taken place." lead="Thank you to everyone who came to honor this year’s graduates and honorees.">
         <Link href="/seminary" className="btn btn-gold mt-8">
           The Seminary & Chaplaincy Institute
         </Link>
@@ -32,7 +32,7 @@ export default function Elevation() {
 
   return (
     <>
-      <PageHead eyebrow={`${elevation.dateText} · ${org.city}`} title={elevation.name} lead={elevation.theme}>
+      <PageHead eyebrow={`${elevation.dateText} · ${elevation.city}`} title={elevation.name} lead={elevation.theme}>
         <div className="mt-10 flex flex-wrap items-end gap-8">
           <div className="rounded-2xl border border-gold/70 bg-black/30 px-6 py-4 text-center">
             <p className="display text-5xl leading-none text-gold-hi">{days}</p>
@@ -44,6 +44,7 @@ export default function Elevation() {
         </div>
       </PageHead>
 
+      <section className="bg-ivory py-12"><div className="wrap max-w-3xl"><Image src="/events/durham-elevation-2027.jpeg" alt="Official Durham Ecumenical Elevation Celebration invitation — February 27, 2027 at 10 AM" width={1145} height={1374} sizes="(min-width: 1024px) 720px, 100vw" className="mx-auto block w-full h-auto rounded-xl" /><p className="text-center mt-4 font-semibold"><a href="/events/durham-elevation-2027.jpeg" target="_blank" rel="noopener noreferrer" className="text-crimson hover:underline">View full-size celebration flyer</a></p></div></section>
       <section id="details" className="scroll-mt-24 bg-paper py-20 md:py-28">
         <div className="wrap grid gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-20">
           <div data-reveal>
@@ -51,8 +52,7 @@ export default function Elevation() {
             <h2 className="display mt-4 text-[clamp(2rem,4.4vw,3.2rem)]">Honoring today’s leaders for tomorrow’s assignment.</h2>
             <div className="prose-nsdm mt-6 max-w-2xl text-[1.12rem] leading-relaxed text-ink/85">
               <p>
-                The {org.seminaryShort} gathers leaders from many churches to celebrate. Graduates receive their certificates and degrees, this year’s
-                honorary doctorates are conferred, and leaders are elevated to their next assignment.
+                The {org.seminaryShort} gathers leaders from many churches to celebrate. Honorary doctorates recognize distinguished service, and leaders are elevated to their next assignment. Dr. Marquetta Matthews serves as NSDM Regional Director.
               </p>
               <p>Families, churches and friends of the graduates are welcome.</p>
             </div>

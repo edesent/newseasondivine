@@ -53,6 +53,7 @@ export default function Footer() {
                 </Link>
               </li>
             ))}
+            <li><Link href="/prayer" className="hover:text-gold-hi">21 Days of Prayer</Link></li>
             <li>
               <Link href="/give" className="hover:text-gold-hi">
                 Give
