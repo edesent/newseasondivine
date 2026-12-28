@@ -63,14 +63,10 @@ export default function Seminary() {
             <p className="mt-6 text-sm text-ivory/90">Program leadership: Apostle Dr. Sctonda Kelly Gordon, President &amp; Chancellor; Dr. Heldin C. Gordon, Director of Pastoral Care; Dr. Fredricka E. Middleton, Chaplaincy Program Director.</p>
             <a href="#enroll" className="btn btn-gold mt-6">Request enrollment information</a>
           </div>
-          <div className="mt-8 grid gap-6 md:grid-cols-2">
-            <figure className="rounded-xl border border-gold/30 overflow-hidden bg-white"><Image src="/events/soar-enrollment-2027.jpeg" alt="2027 is your year to SOAR — winter classes, degree and certificate programs" width={1199} height={1312} sizes="(min-width: 1024px) 720px, 100vw" className="mx-auto block w-full h-auto rounded-xl" /><figcaption className="p-4 text-center"><a href="/events/soar-enrollment-2027.jpeg" target="_blank" rel="noopener noreferrer" className="font-semibold text-crimson hover:underline">View full-size enrollment flyer</a></figcaption></figure>
-            <figure id="chaplaincy-2027" className="scroll-mt-24 rounded-xl border border-gold/30 overflow-hidden bg-white"><Image src="/events/chaplaincy-2027.webp" alt="NSDM chaplaincy certification pathway, program highlights and career settings" width={1219} height={1290} sizes="(min-width: 1024px) 720px, 100vw" className="mx-auto block w-full h-auto rounded-xl" /><figcaption className="p-4 text-center"><a href="/events/chaplaincy-2027.webp" target="_blank" rel="noopener noreferrer" className="font-semibold text-crimson hover:underline">View full-size chaplaincy flyer</a></figcaption></figure>
-          </div>
-          <details className="mt-5 rounded-xl border border-ink/10 p-4">
-            <summary className="cursor-pointer font-semibold">Archive: Fall 2026 enrollment flyer</summary>
-            <Image src="/images/img-2378.jpeg" alt="Fall 2026 enrollment schedule (archived)" width={1024} height={1536} sizes="(min-width: 1024px) 896px, 100vw" className="mt-4 mx-auto block h-auto w-full rounded-lg" />
-          </details>
+          <figure className="mt-8 mx-auto max-w-3xl rounded-xl border border-gold/30 overflow-hidden bg-white">
+            <Image src="/events/soar-enrollment-2027.jpeg" alt="2027 is your year to SOAR — winter classes, degree and certificate programs" width={1199} height={1312} sizes="(min-width: 1024px) 768px, 100vw" className="block w-full h-auto" />
+            <figcaption className="p-4 text-center"><a href="/events/soar-enrollment-2027.jpeg" target="_blank" rel="noopener noreferrer" className="font-semibold text-crimson hover:underline">View full-size enrollment flyer</a></figcaption>
+          </figure>
         </div>
       </section>
 
@@ -106,21 +102,12 @@ export default function Seminary() {
               Questions? Call the Chancellor’s office at <Obf b64={org.phoneB64} className="font-semibold text-crimson hover:underline" />.
             </p>
           </div>
-          <div data-reveal className="grid content-start gap-6">
-            <div className="framed rotate-[-1deg] rounded-[4px]">
-              <Image
-                src={photos.chaplaincyEnrollment.src}
-                alt={photos.chaplaincyEnrollment.alt}
-                width={photos.chaplaincyEnrollment.w}
-                height={photos.chaplaincyEnrollment.h}
-                sizes="(min-width: 1024px) 440px, 90vw"
-                className="block h-auto w-full rounded-[2px]"
-              />
+          <figure id="chaplaincy-2027" data-reveal className="scroll-mt-24 grid content-start gap-4">
+            <div className="framed rounded-[4px]">
+              <Image src="/events/chaplaincy-2027.webp" alt="2027 NSDM Chaplaincy Program — certification pathways, training highlights and marketplace ministry" width={1219} height={1290} sizes="(min-width: 1024px) 440px, 90vw" className="block w-full h-auto rounded-[2px]" />
             </div>
-            <p className="text-[0.92rem] text-muted">
-              Archived fall 2026 promotional graphic. Winter classes begin January 25, 2027; online chaplaincy meets Mondays, 7–9 PM Eastern.
-            </p>
-          </div>
+            <figcaption className="text-[0.92rem] text-muted">Winter classes begin January 25, 2027. Online chaplaincy classes meet Mondays, 7–9 PM Eastern. <a href="/events/chaplaincy-2027.webp" target="_blank" rel="noopener noreferrer" className="font-semibold text-crimson hover:underline">View full-size chaplaincy flyer.</a></figcaption>
+          </figure>
         </div>
       </section>
 
