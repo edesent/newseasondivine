@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import PageHead from "@/components/PageHead";
 import { org, sabbath } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Give",
-  description: `Give securely to ${org.name} through Tithely or Cash App: support worship, outreach, missions, and the Seminary.`,
+  description: `Give to ${org.name} through Tithely, Zelle, Cash App, by check, or in person: support worship, outreach, missions, and the Seminary.`,
   alternates: { canonical: "/give" },
 };
 
@@ -19,7 +20,26 @@ const notes = [
 export default function Give() {
   return (
     <>
-      <PageHead eyebrow="Give" title="Sow into a new season." lead="Give securely online through Tithely, through Cash App, or in person on the Sabbath." />
+      <PageHead eyebrow="Give" title="Sow into a new season." lead="Partner with New Season Divine Ministries to advance Kingdom education, chaplaincy, outreach and global missions." />
+
+      <section className="bg-paper py-12 md:py-16">
+        <div className="wrap grid items-center gap-8 lg:grid-cols-2 lg:gap-14">
+          <Image src="/images/ways-to-give-and-sow.png" alt="New Season Divine Ministries Ways to Give and Sow: Zelle NEWSEASONDMAUG, Cash App Newseasondm, checks payable to New Season Divine Ministries. Luke 6:38 KJV." width={1254} height={1254} priority className="mx-auto h-auto w-full max-w-2xl rounded-xl border border-gold/30 shadow-lg" sizes="(min-width: 1024px) 50vw, 100vw" />
+          <div>
+            <h2 className="display text-[clamp(1.9rem,4vw,3rem)]">Ways to Give &amp; Sow</h2>
+            <dl className="mt-6 divide-y divide-ink/10 border-y border-ink/10 text-[1.05rem]">
+              <div className="py-4"><dt className="font-semibold text-crimson">Zelle</dt><dd className="mt-1 break-all font-bold text-ink">NEWSEASONDMAUG</dd></div>
+              <div className="py-4"><dt className="font-semibold text-crimson">Cash App</dt><dd className="mt-1"><a className="font-bold underline underline-offset-4" href={org.cashUrl} target="_blank" rel="noopener noreferrer">${org.cashTag}</a></dd></div>
+              <div className="py-4"><dt className="font-semibold text-crimson">Checks</dt><dd className="mt-1">Make checks payable to <strong>New Season Divine Ministries</strong>.</dd></div>
+              <div className="py-4"><dt className="font-semibold text-crimson">Tithely</dt><dd className="mt-2"><a href={org.tithelyUrl} target="_blank" rel="noopener noreferrer" className="btn btn-crimson">Give securely through Tithely</a></dd></div>
+            </dl>
+            <figure className="mt-8 border-l-2 border-gold pl-5">
+              <blockquote className="verse text-2xl text-ink/85">“Give, and it shall be given unto you; good measure, pressed down, and shaken together, and running over, shall men give into your bosom.”</blockquote>
+              <figcaption className="eyebrow mt-2 text-[0.64rem] text-muted">Luke 6:38 (KJV)</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
 
       <section className="night border-b border-gold/30 py-14 md:py-16">
         <div data-reveal className="wrap flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
