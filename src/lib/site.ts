@@ -56,7 +56,7 @@ export const pastors = {
     name: "Dr. Sctonda Kelly Gordon",
     role: "Apostle & Overseer",
     first: "Apostle Sctonda",
-    seminaryRole: "Chancellor & President of the Seminary",
+    seminaryRole: "President & Chancellor",
   },
 };
 
@@ -110,23 +110,24 @@ export function daysUntil(date: string, now = new Date()) {
  * form and on the seminary's flyers; the time and place haven't been given yet.
  */
 export const elevation = {
-  name: "Ecumenical Elevation & Graduation Celebration",
-  date: "2026-12-05",
-  endsOn: "2026-12-05",
-  dateText: "Saturday, December 5, 2026",
-  month: "DEC",
-  day: "5",
+  name: "Ecumenical Elevation Celebration",
+  date: "2027-02-27",
+  endsOn: "2027-02-27",
+  dateText: "Saturday, February 27, 2027",
+  month: "FEB",
+  day: "27",
   theme: "Honoring today’s leaders for tomorrow’s assignment",
-  time: "",
-  place: "",
+  time: "10:00 AM Eastern",
+  place: "Durham Recharge Center · Durham, NC (contact NSDM for venue details)",
+  city: "Durham, North Carolina",
 };
 
 export const elevationAhead = (now = new Date()) => stillAhead(elevation.endsOn, now);
 
 /** Honorary doctoral submissions for the 2026 class (from the program flyer). */
 export const honorary = {
-  deadline: "2026-10-31",
-  deadlineText: "October 31, 2026",
+  deadline: "2027-02-01",
+  deadlineText: "February 1, 2027",
 };
 
 export const honoraryOpen = (now = new Date()) => stillAhead(honorary.deadline, now);
@@ -210,9 +211,9 @@ export const honoraryPackage = [
  * the full list and tuition are blanks until the Chancellor sends them.
  */
 export const programs = {
-  list: "Six-month Certified Chaplain Program",
+  list: "Chaplaincy, Life & Career Coaching, Published Author and Innovative Christian Leadership certificates; bachelor’s, master’s and doctoral pathways",
   tuition: "",
-  nextTerm: "Monday, September 14, 2026 · 7–9 PM",
+  nextTerm: "Monday, January 25, 2027 · 7–9 PM Eastern",
 };
 
 /** Topics on the contact form. The seminary ones route the same way, but say what the visitor wants. */
