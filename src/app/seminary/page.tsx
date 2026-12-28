@@ -63,6 +63,10 @@ export default function Seminary() {
             <p className="mt-6 text-sm text-ivory/90">Program leadership: Apostle Dr. Sctonda Kelly Gordon, President &amp; Chancellor; Dr. Heldin C. Gordon, Director of Pastoral Care; Dr. Fredricka E. Middleton, Chaplaincy Program Director.</p>
             <a href="#enroll" className="btn btn-gold mt-6">Request enrollment information</a>
           </div>
+          <div className="mt-8 grid gap-6 md:grid-cols-2">
+            <figure className="rounded-xl border border-gold/30 overflow-hidden bg-white"><Image src="/events/soar-enrollment-2027.jpeg" alt="2027 is your year to SOAR — winter classes, degree and certificate programs" width={1199} height={1312} sizes="(min-width: 1024px) 720px, 100vw" className="mx-auto block w-full h-auto rounded-xl" /><figcaption className="p-4 text-center"><a href="/events/soar-enrollment-2027.jpeg" target="_blank" rel="noopener noreferrer" className="font-semibold text-crimson hover:underline">View full-size enrollment flyer</a></figcaption></figure>
+            <figure id="chaplaincy-2027" className="scroll-mt-24 rounded-xl border border-gold/30 overflow-hidden bg-white"><Image src="/events/chaplaincy-2027.webp" alt="NSDM chaplaincy certification pathway, program highlights and career settings" width={1219} height={1290} sizes="(min-width: 1024px) 720px, 100vw" className="mx-auto block w-full h-auto rounded-xl" /><figcaption className="p-4 text-center"><a href="/events/chaplaincy-2027.webp" target="_blank" rel="noopener noreferrer" className="font-semibold text-crimson hover:underline">View full-size chaplaincy flyer</a></figcaption></figure>
+          </div>
           <details className="mt-5 rounded-xl border border-ink/10 p-4">
             <summary className="cursor-pointer font-semibold">Archive: Fall 2026 enrollment flyer</summary>
             <Image src="/images/img-2378.jpeg" alt="Fall 2026 enrollment schedule (archived)" width={1024} height={1536} sizes="(min-width: 1024px) 896px, 100vw" className="mt-4 mx-auto block h-auto w-full rounded-lg" />
