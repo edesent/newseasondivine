@@ -44,6 +44,7 @@ export default function Elevation() {
         </div>
       </PageHead>
 
+      <section className="bg-ivory py-12"><div className="wrap max-w-3xl"><Image src="/events/durham-elevation-2027.jpeg" alt="Official Durham Ecumenical Elevation Celebration invitation — February 27, 2027 at 10 AM" width={1145} height={1374} sizes="(min-width: 1024px) 720px, 100vw" className="mx-auto block w-full h-auto rounded-xl" /><p className="text-center mt-4 font-semibold"><a href="/events/durham-elevation-2027.jpeg" target="_blank" rel="noopener noreferrer" className="text-crimson hover:underline">View full-size celebration flyer</a></p></div></section>
       <section id="details" className="scroll-mt-24 bg-paper py-20 md:py-28">
         <div className="wrap grid gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-20">
           <div data-reveal>
