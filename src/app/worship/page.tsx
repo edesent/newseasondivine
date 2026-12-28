@@ -5,7 +5,7 @@ import { ContactForm } from "@/components/Forms";
 import { Obf } from "@/components/Obf";
 import PageHead from "@/components/PageHead";
 import { photos } from "@/lib/photos";
-import { org, pastors, sabbath } from "@/lib/site";
+import { org, pastors, sabbath, stillAhead } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Sabbath Worship",
@@ -37,6 +37,10 @@ export default function Worship() {
         </div>
       </PageHead>
 
+      {stillAhead("2027-01-02") && <section id="new-year-breakfast" className="scroll-mt-24 bg-[#142045] text-ivory py-14 md:py-20">
+        <div className="wrap max-w-4xl"><p className="eyebrow text-gold-hi">Saturday, January 2, 2027 · 10 AM–12 Noon Eastern</p><h2 className="display mt-3 text-3xl md:text-5xl">Start the New Year covered in prayer.</h2><p className="mt-5 text-lg">Join Senior Pastor Dr. Heldin C. Gordon &amp; Apostle Dr. Sctonda Kelly Gordon for our New Year Prayer Breakfast. All families and individuals are invited.</p><p className="mt-4 font-semibold">Faith, Family &amp; Living in Purpose</p><blockquote className="verse mt-3 text-2xl">“As for me and my house, we will serve the LORD.” — Joshua 24:15 (KJV)</blockquote><p className="mt-5">{org.venue}, {org.street}, {org.city}, {org.stateCode}</p><a href={org.maps} target="_blank" rel="noopener noreferrer" className="btn btn-gold mt-6">Get directions</a></div>
+      </section>}
+      <section className="bg-ivory py-10"><div className="wrap flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between"><div><h2 className="display text-2xl">21 Days of Prayer &amp; Consecration</h2><p className="mt-2">January 1–21, 2027 · 12 AM Eastern on Facebook Live.</p></div><Link href="/prayer" className="btn btn-crimson self-start sm:self-auto">Daily prayer calendar</Link></div></section>
       <section className="bg-paper py-20 md:py-28">
         <div className="wrap">
           <div data-reveal className="max-w-2xl">
